@@ -1,0 +1,27 @@
+## .gitignore для C# проекта
+
+# Сборки Visual Studio
+bin/
+obj/
+
+# Файлы пользователя
+*.user
+*.suo
+
+# Файлы резервных копий
+*.backup
+
+# Файлы пакетов NuGet
+packages/
+
+# Резервные файлы и файлы преобразований
+*.bak
+*.transform
+
+# Временные файлы
+tmp/
+temp/
+
+# Файлы Visual Studio
+.vs/
+*.csproj.user
